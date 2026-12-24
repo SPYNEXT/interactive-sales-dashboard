@@ -1,0 +1,19 @@
+{
+  "records": 1000,
+  "revenue": 2529545000,
+  "profit": 760833009,
+  "regions": [
+    "North",
+    "South",
+    "East",
+    "West"
+  ],
+  "products": [
+    "Laptop",
+    "Phone",
+    "Tablet",
+    "Monitor",
+    "Keyboard"
+  ],
+  "note": "Synthetic sample data"
+}
